@@ -1,28 +1,17 @@
-# Mobile-Study-jam-1-An-Nisaa
-as MiawMeow
+# profile_app
 
-# Profile App — Study Jam #01 Mobile Development
-Aplikasi profil peserta sederhana berbasis **Flutter & Dart** yang dibuat dalam rangkaian kegiatan **Study Jam #01: Mobile Development** bersama **Google Developer Groups on Campus (GDGOC) Politeknik Elektronika Negeri Surabaya (PENS)**[cite: 3, 4].
+A new Flutter project.
 
-## Fitur & Tampilan
-- **Antarmuka Minimalis (Antislop Edition):** Latar gelap netral dengan hierarki tipografi yang tegas dan ruang napas lega.
-- **Spotlight Card Interaktif:** Efek sorotan cahaya radial halus yang mengikuti posisi kursor di atas kartu profil (berbasis `MouseRegion` dan `CustomPaint`).
-- **Modularisasi Kode:** Data profil (`profil.dart`), fungsi sapaan (`halo.dart`), dan UI utama (`main.dart`) dipisah agar rapi dan mudah dirawat.
+## Getting Started
 
-## Struktur Proyek
-```text
-SJ1-MobileDev-GDGOCPENS/
-├── latihan_dart/
-│   ├── dasar.dart          # Latihan sintaks dasar Dart (variabel, koleksi, loop, fungsi)
-│   └── profil.dart         # Latihan class & objek Profil
-├── profile_app/
-│   ├── lib/
-│   │   ├── halo.dart       # Fungsi buatSapaan()
-│   │   ├── main.dart       # Entry point & UI Spotlight Card
-│   │   └── profil.dart     # Model data & objek profilUtama
-│   └── test/
-│       └── widget_test.dart # Pengujian tampilan profil
-├── screenshots/
-│   └── profil-app.png      # Bukti tangkapan layar aplikasi berjalan
-├── DESIGN.md               # Panduan desain (palet warna, tipografi, interaksi)
-└── README.md
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
